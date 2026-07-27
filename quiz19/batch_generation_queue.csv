@@ -1,0 +1,55 @@
+asset_id,asset_type,file_name,round,question_number,question_text,answer,main_visual_clue,stat_pct,image_prompt
+opening_title,title_card,opening_title.png,Opening,,General Knowledge & Science Trivia!,,,,glowing globe surrounded by science symbols atoms stars books dramatic dark blue atmosphere cinematic wide shot no text no words no letters
+wyr_header,title_card,wyr_header.png,WarmUp,,WARM-UP: WOULD YOU RATHER?,,,,dark cozy library with glowing globe and telescope warm lighting cinematic wide shot no text no words no letters
+w01,wyr_scene,,WarmUp,1,Explore Space or Explore the Ocean?,,🚀|🌊,54,
+w02,wyr_scene,,WarmUp,2,Study History or Study Science?,,📜|🔬,52,
+w03,wyr_scene,,WarmUp,3,Read a Book or Watch a Documentary?,,📖|🎥,61,
+w04,wyr_scene,,WarmUp,4,Ancient Egypt or Ancient Rome?,,🐫|🏛️,55,
+w05,wyr_scene,,WarmUp,5,Dinosaurs or Sharks?,,🦖|🦈,58,
+w06,wyr_scene,,WarmUp,6,Solve a Mystery or Learn a New Fact?,,🔍|💡,63,
+w07,wyr_scene,,WarmUp,7,Explore a Cave or Climb a Mountain?,,🕳️|⛰️,56,
+w08,wyr_scene,,WarmUp,8,Human Body or Animal Kingdom?,,🫀|🐾,60,
+w09,wyr_scene,,WarmUp,9,Trivia Night or Escape Room?,,🧠|🔐,67,
+w10,wyr_scene,,WarmUp,10,Museum or Planetarium?,,🏛️|🔭,53,
+transition,title_card,transition.png,Transition,,"Warm-up done! Now let's test your REAL knowledge...",,,,glowing science laboratory with beakers and equations dramatic lighting cinematic wide shot no text no words no letters
+round_01,title_card,round_01_easy.png,ROUND 1,,ROUND 1: EASY,,,,bright colorful science classroom with globe and models cinematic wide shot no text no words no letters
+q01,question_scene,scene_q01.png,1,1,What is the largest planet in our solar system?,Jupiter,,,massive gas giant planet with swirling storm bands deep space photography cinematic wide shot no text no words
+q02,question_scene,scene_q02.png,1,2,How many bones are in the adult human body?,206,,,glowing anatomical skeleton illustration abstract medical art cinematic wide shot no text no words
+q03,question_scene,scene_q03.png,1,3,What is the largest ocean on Earth?,Pacific Ocean,,,vast blue ocean horizon aerial view sparkling water cinematic wide shot no text no words
+q04,question_scene,scene_q04.png,1,4,What gas do plants absorb from the atmosphere?,Carbon Dioxide,,,lush green forest canopy sunlight filtering through leaves cinematic wide shot no text no words
+q05,question_scene,scene_q05.png,1,5,What is the tallest mountain in the world?,Mount Everest,,,majestic snow capped mountain peak dramatic clouds cinematic wide shot no text no words
+q06,question_scene,scene_q06.png,1,6,How many continents are there?,Seven,,,glowing world map illustration from space abstract cinematic wide shot no text no words no numbers
+q07,question_scene,scene_q07.png,1,7,What is the closest star to Earth?,The Sun,,,brilliant golden sun with solar flares space photography cinematic wide shot no text no words
+q08,question_scene,scene_q08.png,1,8,What is the largest mammal in the world?,Blue Whale,,,massive blue whale swimming in deep ocean sunbeams cinematic wide shot no text no words
+q09,question_scene,scene_q09.png,1,9,What organ pumps blood through the body?,The Heart,,,glowing anatomical heart illustration abstract medical art cinematic wide shot no text no words
+q10,question_scene,scene_q10.png,1,10,What is the hardest natural substance on Earth?,Diamond,,,sparkling diamond crystal macro photography dramatic light cinematic wide shot no text no words
+round_02,title_card,round_02_medium.png,ROUND 2,,ROUND 2: GETTING HARDER,,,,dark laboratory with glowing test tubes and equipment cinematic wide shot no text no words no letters
+q11,question_scene,scene_q11.png,2,11,What is the smallest planet in our solar system?,Mercury,,,small rocky cratered planet close to sun space photography cinematic wide shot no text no words
+q12,question_scene,scene_q12.png,2,12,How many chambers does the human heart have?,Four,,,glowing anatomical heart cross section illustration cinematic wide shot no text no words no numbers
+q13,question_scene,scene_q13.png,2,13,What is the largest hot desert in the world?,Sahara,,,vast golden sand dunes desert landscape dramatic sky cinematic wide shot no text no words
+q14,question_scene,scene_q14.png,2,14,What is the approximate speed of light?,300000 km per second,,,abstract glowing light beams streaking through darkness cinematic wide shot no text no words no numbers
+q15,question_scene,scene_q15.png,2,15,What is the longest river in the world?,Nile,,,winding river through desert landscape aerial view cinematic wide shot no text no words
+q16,question_scene,scene_q16.png,2,16,How many legs does a spider have?,Eight,,,intricate spider web with dew drops macro photography cinematic wide shot no text no words no numbers
+q17,question_scene,scene_q17.png,2,17,What is the chemical symbol for gold?,Au,,,glowing gold nuggets and bars macro photography cinematic wide shot no text no words no letters
+q18,question_scene,scene_q18.png,2,18,What planet is known as the Red Planet?,Mars,,,red rocky Martian surface landscape space photography cinematic wide shot no text no words
+q19,question_scene,scene_q19.png,2,19,What is the largest bone in the human body?,Femur,,,glowing anatomical leg bone illustration abstract medical art cinematic wide shot no text no words
+q20,question_scene,scene_q20.png,2,20,How many hearts does an octopus have?,Three,,,colorful octopus swimming in coral reef cinematic wide shot no text no words no numbers
+round_03,title_card,round_03_expert.png,ROUND 3,,ROUND 3: EXPERT LEVEL,,,,dramatic dark observatory with telescope pointed at stars cinematic wide shot no text no words no letters
+q21,question_scene,scene_q21.png,3,21,What is the most abundant gas in Earth's atmosphere?,Nitrogen,,,glowing atmospheric layers illustration from space cinematic wide shot no text no words
+q22,question_scene,scene_q22.png,3,22,What is the smallest bone in the human body?,Stapes,,,glowing anatomical inner ear illustration macro medical art cinematic wide shot no text no words
+q23,question_scene,scene_q23.png,3,23,Which planet has a day longer than its year?,Venus,,,glowing yellow cloudy planet space photography cinematic wide shot no text no words
+q24,question_scene,scene_q24.png,3,24,What is the largest organ in the human body?,Skin,,,glowing microscopic skin cell texture abstract medical art cinematic wide shot no text no words
+q25,question_scene,scene_q25.png,3,25,What percentage of the human brain is water?,75 percent,,,glowing anatomical brain illustration abstract medical art cinematic wide shot no text no words no numbers
+q26,question_scene,scene_q26.png,3,26,What is the only mammal capable of true flight?,Bat,,,bat flying silhouette against moonlit sky cinematic wide shot no text no words
+q27,question_scene,scene_q27.png,3,27,What is the boiling point of water in Celsius?,100 degrees,,,steam rising from boiling water pot macro photography cinematic wide shot no text no words no numbers
+q28,question_scene,scene_q28.png,3,28,How many teeth does an adult human typically have?,32,,,glowing anatomical teeth illustration abstract dental art cinematic wide shot no text no words no numbers
+q29,question_scene,scene_q29.png,3,29,What is the largest species of shark?,Whale Shark,,,massive gentle whale shark swimming deep blue ocean cinematic wide shot no text no words
+q30,question_scene,scene_q30.png,3,30,What is the most common element in the universe?,Hydrogen,,,glowing nebula cosmic gas cloud deep space photography cinematic wide shot no text no words
+round_04,title_card,round_04_final.png,ROUND 4,,ROUND 4: FINAL CHALLENGE,,,,golden trophy glowing surrounded by stars and atoms celebration atmosphere cinematic wide shot no text no words no letters
+q31,question_scene,scene_q31.png,4,31,What is known as the powerhouse of the cell?,Mitochondria,,,glowing microscopic cell structure abstract biology art cinematic wide shot no text no words
+q32,question_scene,scene_q32.png,4,32,How many moons does Mars have?,Two,,,red planet with two small moons space photography cinematic wide shot no text no words no numbers
+q33,question_scene,scene_q33.png,4,33,What is the rarest human blood type?,AB negative,,,glowing abstract blood cells illustration medical art cinematic wide shot no text no words
+q34,question_scene,scene_q34.png,4,34,What is the tallest waterfall in the world?,Angel Falls,,,dramatic tall waterfall cascading through jungle mist cinematic wide shot no text no words
+q35,question_scene,scene_q35.png,4,35,Which planet rotates in the opposite direction from most others?,Venus,,,glowing yellow cloudy planet rotating space photography cinematic wide shot no text no words
+outro,outro,outro_scoreboard.png,Outro,,How many did you get right?,,,,
+end_screen,outro,end_screen.png,End,,Subscribe for more Knowledge Quizzes!,,,,

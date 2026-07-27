@@ -64,6 +64,8 @@ HOOK_LINES = {
     "quiz20": ("TECH & GADGETS", "+ WOULD YOU RATHER!"),
     "quiz17": ("GUESS THE GAME", "BY EMOJI!"),
     "quiz18": ("GUESS THE JOB", "BY EMOJI!"),
+    "quiz19": ("GENERAL KNOWLEDGE", "+ WOULD YOU RATHER!"),
+    "quiz21": ("REAL ESTATE TRIVIA", "+ WOULD YOU RATHER!"),
 }
 HOOK_SUB = "Most people fail Q3..."
 # ─────────────────────────────────────────────────────────────────────────────

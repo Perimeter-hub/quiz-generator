@@ -1,0 +1,55 @@
+asset_id,asset_type,file_name,round,question_number,question_text,answer,main_visual_clue,stat_pct,image_prompt
+opening_title,title_card,opening_title.png,Opening,,Real Estate Trivia!,,,,elegant modern house exterior golden hour warm lighting real estate photography cinematic wide shot no text no words no letters
+wyr_header,title_card,wyr_header.png,WarmUp,,WARM-UP: WOULD YOU RATHER?,,,,cozy living room with large windows natural light real estate interior cinematic wide shot no text no words no letters
+w01,wyr_scene,,WarmUp,1,Buy a Home or Rent Forever?,,🏠|🔑,68,
+w02,wyr_scene,,WarmUp,2,Old Charm or Brand New Construction?,,🏚️|🏗️,54,
+w03,wyr_scene,,WarmUp,3,Big Backyard or Rooftop Terrace?,,🌳|🏙️,61,
+w04,wyr_scene,,WarmUp,4,City Apartment or Suburban House?,,🏢|🏡,57,
+w05,wyr_scene,,WarmUp,5,Fixer-Upper or Move-In Ready?,,🔨|✨,71,
+w06,wyr_scene,,WarmUp,6,Ocean View or Mountain View?,,🌊|⛰️,53,
+w07,wyr_scene,,WarmUp,7,Open Floor Plan or Cozy Separate Rooms?,,🛋️|🚪,64,
+w08,wyr_scene,,WarmUp,8,Backyard Pool or Home Gym?,,🏊|🏋️,55,
+w09,wyr_scene,,WarmUp,9,Perfect Location or More Square Footage?,,📍|📐,58,
+w10,wyr_scene,,WarmUp,10,Starter Home or Wait for the Forever Home?,,🏠|💍,52,
+transition,title_card,transition.png,Transition,,"Warm-up done! Now let's test your REAL estate knowledge...",,,,professional real estate agent desk with house model and documents warm lighting cinematic wide shot no text no words no letters
+round_01,title_card,round_01_easy.png,ROUND 1,,ROUND 1: EASY,,,,bright modern real estate office with property photos on wall cinematic wide shot no text no words no letters
+q01,question_scene,scene_q01.png,1,1,What does ROI stand for in real estate?,Return on Investment,,,glowing upward graph arrow over house silhouette abstract finance art cinematic wide shot no text no words
+q02,question_scene,scene_q02.png,1,2,What does a home inspection primarily check?,The condition of the property,,,inspector with clipboard examining house exterior cinematic wide shot no text no words no people faces
+q03,question_scene,scene_q03.png,1,3,What does HOA stand for?,Homeowners Association,,,suburban neighborhood with matching houses tree lined street cinematic wide shot no text no words
+q04,question_scene,scene_q04.png,1,4,What is a fixer-upper?,A home that needs repairs,,,old house with peeling paint and overgrown yard renovation potential cinematic wide shot no text no words
+q05,question_scene,scene_q05.png,1,5,What does sq ft measure in a property listing?,Square footage,,,architectural blueprint floor plan on table cinematic wide shot no text no words no numbers
+q06,question_scene,scene_q06.png,1,6,What is a mortgage?,A home loan,,,house keys resting on stack of documents warm lighting cinematic wide shot no text no words
+q07,question_scene,scene_q07.png,1,7,What does MLS stand for in real estate?,Multiple Listing Service,,,real estate agent showing tablet with property listings cinematic wide shot no text no words no people faces
+q08,question_scene,scene_q08.png,1,8,A real estate agent's commission is typically based on what?,The sale price,,,handshake over house model on desk cinematic wide shot no text no words no people
+q09,question_scene,scene_q09.png,1,9,What is curb appeal?,How attractive a property looks from the street,,,charming house exterior with manicured garden and flowers cinematic wide shot no text no words
+q10,question_scene,scene_q10.png,1,10,What does closing refer to in a home sale?,Finalizing the transaction,,,pen signing documents on wooden desk with house keys cinematic wide shot no text no words no people
+round_02,title_card,round_02_medium.png,ROUND 2,,ROUND 2: GETTING HARDER,,,,modern architect office with blueprints and models cinematic wide shot no text no words no letters
+q11,question_scene,scene_q11.png,2,11,What does a home appraisal determine?,The property's value,,,appraiser walking through house with notepad cinematic wide shot no text no words no people faces
+q12,question_scene,scene_q12.png,2,12,What is a contingency in a real estate contract?,A condition that must be met,,,contract document with pen on desk closeup cinematic wide shot no text no words
+q13,question_scene,scene_q13.png,2,13,What does escrow refer to?,A neutral third party holding funds,,,safe deposit box with documents and keys cinematic wide shot no text no words
+q14,question_scene,scene_q14.png,2,14,What is home equity?,The value you own outright,,,glowing house with rising value graph abstract finance art cinematic wide shot no text no words
+q15,question_scene,scene_q15.png,2,15,What does APR stand for?,Annual Percentage Rate,,,calculator and financial documents on desk cinematic wide shot no text no words no letters
+q16,question_scene,scene_q16.png,2,16,What is a short sale in real estate?,Selling for less than owed on the mortgage,,,for sale sign in front of house dramatic lighting cinematic wide shot no text no words
+q17,question_scene,scene_q17.png,2,17,What does PMI stand for?,Private Mortgage Insurance,,,insurance documents and house model on desk cinematic wide shot no text no words no letters
+q18,question_scene,scene_q18.png,2,18,What is zoning in real estate?,Rules for how land can be used,,,aerial view of city blocks with different building types cinematic wide shot no text no words
+q19,question_scene,scene_q19.png,2,19,What is a listing price?,The asking price set by the seller,,,elegant house exterior with for sale sign cinematic wide shot no text no words no numbers
+q20,question_scene,scene_q20.png,2,20,What does selling a property as-is mean?,Sold in current condition with no repairs,,,rustic house exterior needing repairs cinematic wide shot no text no words
+round_03,title_card,round_03_expert.png,ROUND 3,,ROUND 3: EXPERT LEVEL,,,,luxury high rise office with city skyline view cinematic wide shot no text no words no letters
+q21,question_scene,scene_q21.png,3,21,What is cap rate used to measure in an investment property?,The return on investment,,,glowing percentage symbol over apartment building abstract finance art cinematic wide shot no text no words
+q22,question_scene,scene_q22.png,3,22,What is amortization?,Gradually paying off a loan over time,,,calendar and calculator with house model cinematic wide shot no text no words
+q23,question_scene,scene_q23.png,3,23,What does FSBO stand for?,For Sale By Owner,,,homeowner placing yard sign in front of house cinematic wide shot no text no words no letters no people faces
+q24,question_scene,scene_q24.png,3,24,What is a 1031 exchange used for?,Deferring capital gains tax on property sales,,,two house models balanced on scale abstract finance art cinematic wide shot no text no words no numbers
+q25,question_scene,scene_q25.png,3,25,What is title insurance meant to protect against?,Ownership disputes,,,official document with wax seal and house keys cinematic wide shot no text no words
+q26,question_scene,scene_q26.png,3,26,What does DTI stand for in mortgage lending?,Debt-to-Income ratio,,,financial documents and calculator closeup cinematic wide shot no text no words no letters
+q27,question_scene,scene_q27.png,3,27,What is a balloon payment?,A large final loan payment,,,glowing balloon shape over stack of coins abstract finance art cinematic wide shot no text no words
+q28,question_scene,scene_q28.png,3,28,What is earnest money in a real estate deal?,A deposit showing serious intent to buy,,,stack of cash and house keys on document cinematic wide shot no text no words
+q29,question_scene,scene_q29.png,3,29,What does REO stand for in banking?,Real Estate Owned,,,bank owned house with foreclosure sign cinematic wide shot no text no words no letters
+q30,question_scene,scene_q30.png,3,30,What is the main purpose of a real estate disclosure form?,To reveal known property issues,,,homeowner reviewing document at kitchen table cinematic wide shot no text no words no people faces
+round_04,title_card,round_04_final.png,ROUND 4,,ROUND 4: FINAL CHALLENGE,,,,golden trophy on pedestal surrounded by miniature houses celebration cinematic wide shot no text no words no letters
+q31,question_scene,scene_q31.png,4,31,What does turnkey property mean?,Ready to move in with no repairs needed,,,beautifully staged modern living room move in ready cinematic wide shot no text no words
+q32,question_scene,scene_q32.png,4,32,What is a duplex?,A building with two separate housing units,,,twin house building with two front doors cinematic wide shot no text no words
+q33,question_scene,scene_q33.png,4,33,What does square footage measure in a property?,The total floor area,,,architectural floor plan blueprint on table cinematic wide shot no text no words no numbers
+q34,question_scene,scene_q34.png,4,34,What does it mean to flip a house?,Buying, renovating, and reselling for profit,,,before and after renovation house exterior split scene cinematic wide shot no text no words
+q35,question_scene,scene_q35.png,4,35,What does underwriting assess in a mortgage application?,The borrower's creditworthiness,,,financial review documents and calculator on desk cinematic wide shot no text no words
+outro,outro,outro_scoreboard.png,Outro,,How many did you get right?,,,,
+end_screen,outro,end_screen.png,End,,Subscribe for more Trivia Quizzes!,,,,
