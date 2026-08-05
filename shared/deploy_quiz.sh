@@ -1,7 +1,8 @@
 #!/bin/bash
-# Quiz Blitz — One-Command Deploy
+# Quiz Blitz — One-Command Build & Review
 # Downloads quiz files + shared scripts from GitHub, builds video+intro+short,
-# then uploads both to YouTube. Run from the quiz-generator/ ROOT folder.
+# then prepares a review package (title/description/tags/pinned comment) for
+# YOU to check and publish manually on YouTube. Does NOT auto-upload.
 #
 # Usage:  bash shared/deploy_quiz.sh quiz18
 #
@@ -18,12 +19,12 @@ REPO="https://raw.githubusercontent.com/Perimeter-hub/quiz-generator/main"
 TS=$(date +%s)
 
 echo "════════════════════════════════════════"
-echo "  Quiz Blitz — One-Command Deploy"
+echo "  Quiz Blitz — Build & Review"
 echo "  Target: $QUIZ"
 echo "════════════════════════════════════════"
 echo ""
 
-echo "▶ Step 1/6: Downloading quiz files from GitHub..."
+echo "▶ Step 1/5: Downloading quiz files from GitHub..."
 mkdir -p "$QUIZ"
 for f in batch_generation_queue.csv generate_images.py metadata.json; do
     curl -sL "${REPO}/${QUIZ}/${f}?nocache=${TS}" -o "${QUIZ}/${f}"
@@ -31,17 +32,16 @@ done
 echo "  ✓ CSV, generator, metadata downloaded"
 echo ""
 
-echo "▶ Step 2/6: Downloading latest shared scripts..."
-for f in make_quiz_video.py generate_intro_card.py make_shorts.py build_quiz.sh upload_to_youtube.py; do
+echo "▶ Step 2/5: Downloading latest shared scripts..."
+for f in make_quiz_video.py generate_intro_card.py make_shorts.py prepare_review.py; do
     curl -sL "${REPO}/shared/${f}?nocache=${TS}" -o "shared/${f}"
 done
-chmod +x shared/build_quiz.sh
 echo "  ✓ All scripts updated"
 echo ""
 
 cd "$QUIZ"
 
-echo "▶ Step 3/6: Generating images (skips if already present)..."
+echo "▶ Step 3/5: Generating images (skips if already present)..."
 if [ ! -d "images_and_videos" ] || [ -z "$(ls -A images_and_videos 2>/dev/null)" ]; then
     python3 generate_images.py
 else
@@ -49,33 +49,22 @@ else
 fi
 echo ""
 
-echo "▶ Step 4/6: Assembling video (music auto-copied from quiz1/)..."
+echo "▶ Step 4/5: Assembling video (music auto-copied from quiz1/), intro card, Short..."
 python3 ../shared/make_quiz_video.py
-echo ""
-
-echo "▶ Step 5/6: Adding intro card + building Short..."
 python3 ../shared/generate_intro_card.py
 python3 ../shared/make_shorts.py
 echo ""
 
-echo "▶ Step 6/6: Uploading to YouTube..."
-if [ ! -f "../shared/client_secret.json" ]; then
-    echo "  ⚠  client_secret.json not found — skipping upload."
-    echo "  Files are ready locally: ${QUIZ}_final.mp4, ${QUIZ}_short.mp4"
-    echo "  Set up YouTube API credentials, then run:"
-    echo "    cd $QUIZ && python3 ../shared/upload_to_youtube.py"
-else
-    python3 ../shared/upload_to_youtube.py
-    echo ""
-    echo "  Uploading Short..."
-    python3 ../shared/upload_to_youtube.py --short
-fi
+echo "▶ Step 5/5: Preparing review package..."
+python3 ../shared/prepare_review.py
 
 echo ""
 echo "════════════════════════════════════════"
-echo "  ✅ DEPLOY COMPLETE — $QUIZ"
+echo "  ✅ READY FOR YOUR REVIEW — $QUIZ"
 echo "════════════════════════════════════════"
-echo "  Remember to manually:"
-echo "    - Pin the comment in YouTube Studio"
-echo "    - Link the Short to the main video (Add similar video)"
+echo "  Files ready to upload:"
+echo "    ${QUIZ}_final.mp4"
+echo "    ${QUIZ}_short.mp4"
+echo "  Full details: ${QUIZ}/review.txt"
+echo "  Nothing was uploaded automatically — publish manually when happy."
 echo "════════════════════════════════════════"

@@ -478,7 +478,7 @@ def make_segments(row):
             segs.append((cd_frame, 1.0, "countdown"))
 
         img_a = base.copy()
-        img_a = draw_bar(img_a, f"✓  {answer}", 0.82, COL_A_BAR, COL_YELLOW, fsize=48, bold=True)
+        img_a = draw_bar(img_a, f"{answer}", 0.82, COL_A_BAR, COL_YELLOW, fsize=48, bold=True)
         if qnum and not CLEAN_STYLE:
             img_a = draw_qnum_badge(img_a, qnum)
         img_a = add_avatar(img_a)
