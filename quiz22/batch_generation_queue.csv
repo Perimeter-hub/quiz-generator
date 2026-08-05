@@ -1,0 +1,55 @@
+asset_id,asset_type,file_name,round,question_number,question_text,answer,main_visual_clue,stat_pct,image_prompt
+opening_title,title_card,opening_title.png,Opening,,Guess the Dog Breed!,,,,collage of adorable dog faces different breeds warm lighting cinematic wide shot no text no words no letters
+wyr_header,title_card,wyr_header.png,WarmUp,,WARM-UP: WOULD YOU RATHER?,,,,cozy living room with dog bed and toys warm lighting cinematic wide shot no text no words no letters
+w01,wyr_scene,,WarmUp,1,Big Dog or Small Dog?,,🐕|🐩,58,
+w02,wyr_scene,,WarmUp,2,Fluffy Coat or Short Coat?,,🧸|✨,55,
+w03,wyr_scene,,WarmUp,3,Playful Puppy or Calm Senior Dog?,,🐶|🦴,62,
+w04,wyr_scene,,WarmUp,4,Guard Dog or Lap Dog?,,🛡️|🛋️,53,
+w05,wyr_scene,,WarmUp,5,Long Walks or Backyard Fetch?,,🚶|🎾,60,
+w06,wyr_scene,,WarmUp,6,One Dog or a Pack of Dogs?,,🐕|🐕‍🦺,57,
+w07,wyr_scene,,WarmUp,7,Rescue Dog or Purebred Puppy?,,❤️|🏆,71,
+w08,wyr_scene,,WarmUp,8,Dog Park or Beach Day?,,🐾|🏖️,54,
+w09,wyr_scene,,WarmUp,9,Sleeps in Your Bed or Has Its Own Bed?,,🛏️|🧺,64,
+w10,wyr_scene,,WarmUp,10,Loyal Companion or Clever Trickster?,,❤️|🧠,52,
+transition,title_card,transition.png,Transition,,Warm-up done! Now let's test your REAL dog breed knowledge!,,,,bright dog park with green grass and trees cinematic wide shot no text no words no letters
+round_01,title_card,round_01_easy.png,ROUND 1,,ROUND 1: EASY,,,,cozy pet shop with dog toys and accessories cinematic wide shot no text no words no letters
+q01,question_scene,scene_q01.png,1,1,What dog breed is this?,Golden Retriever,,,golden retriever close up sitting in sunny park cinematic wide shot no text no words
+q02,question_scene,scene_q02.png,1,2,What dog breed is this?,Labrador,,,labrador retriever close up happy expression cinematic wide shot no text no words
+q03,question_scene,scene_q03.png,1,3,What dog breed is this?,German Shepherd,,,german shepherd close up alert stance outdoor cinematic wide shot no text no words
+q04,question_scene,scene_q04.png,1,4,What dog breed is this?,Poodle,,,elegant poodle close up curly groomed coat cinematic wide shot no text no words
+q05,question_scene,scene_q05.png,1,5,What dog breed is this?,Bulldog,,,english bulldog close up wrinkled face cinematic wide shot no text no words
+q06,question_scene,scene_q06.png,1,6,What dog breed is this?,Beagle,,,beagle close up floppy ears outdoor cinematic wide shot no text no words
+q07,question_scene,scene_q07.png,1,7,What dog breed is this?,Dachshund,,,dachshund close up long body short legs cinematic wide shot no text no words
+q08,question_scene,scene_q08.png,1,8,What dog breed is this?,Chihuahua,,,tiny chihuahua close up big eyes cinematic wide shot no text no words
+q09,question_scene,scene_q09.png,1,9,What dog breed is this?,Siberian Husky,,,siberian husky close up blue eyes snowy background cinematic wide shot no text no words
+q10,question_scene,scene_q10.png,1,10,What dog breed is this?,Boxer,,,boxer dog close up muscular build outdoor cinematic wide shot no text no words
+round_02,title_card,round_02_medium.png,ROUND 2,,ROUND 2: GETTING HARDER,,,,upscale dog grooming salon interior cinematic wide shot no text no words no letters
+q11,question_scene,scene_q11.png,2,11,What dog breed is this?,Rottweiler,,,rottweiler close up powerful build outdoor cinematic wide shot no text no words
+q12,question_scene,scene_q12.png,2,12,What dog breed is this?,Great Dane,,,great dane close up towering height outdoor cinematic wide shot no text no words
+q13,question_scene,scene_q13.png,2,13,What dog breed is this?,Shih Tzu,,,shih tzu close up long flowing coat cinematic wide shot no text no words
+q14,question_scene,scene_q14.png,2,14,What dog breed is this?,Border Collie,,,border collie close up black and white coat field cinematic wide shot no text no words
+q15,question_scene,scene_q15.png,2,15,What dog breed is this?,Corgi,,,corgi close up short legs happy expression cinematic wide shot no text no words
+q16,question_scene,scene_q16.png,2,16,What dog breed is this?,Doberman,,,doberman pinscher close up sleek coat alert cinematic wide shot no text no words
+q17,question_scene,scene_q17.png,2,17,What dog breed is this?,Pug,,,pug close up wrinkled face big eyes cinematic wide shot no text no words
+q18,question_scene,scene_q18.png,2,18,What dog breed is this?,Australian Shepherd,,,australian shepherd close up multicolor coat outdoor cinematic wide shot no text no words
+q19,question_scene,scene_q19.png,2,19,What dog breed is this?,Cocker Spaniel,,,cocker spaniel close up long floppy ears cinematic wide shot no text no words
+q20,question_scene,scene_q20.png,2,20,What dog breed is this?,Shiba Inu,,,shiba inu close up fox like face outdoor cinematic wide shot no text no words
+round_03,title_card,round_03_expert.png,ROUND 3,,ROUND 3: EXPERT LEVEL,,,,professional dog show arena with spotlights cinematic wide shot no text no words no letters
+q21,question_scene,scene_q21.png,3,21,What dog breed is this?,Weimaraner,,,weimaraner close up sleek gray coat outdoor cinematic wide shot no text no words
+q22,question_scene,scene_q22.png,3,22,What dog breed is this?,Basset Hound,,,basset hound close up droopy ears sad eyes cinematic wide shot no text no words
+q23,question_scene,scene_q23.png,3,23,What dog breed is this?,Bernese Mountain Dog,,,bernese mountain dog close up tricolor coat snowy background cinematic wide shot no text no words
+q24,question_scene,scene_q24.png,3,24,What dog breed is this?,Akita,,,akita close up dignified expression outdoor cinematic wide shot no text no words
+q25,question_scene,scene_q25.png,3,25,What dog breed is this?,Chow Chow,,,chow chow close up fluffy lion like mane cinematic wide shot no text no words
+q26,question_scene,scene_q26.png,3,26,What dog breed is this?,Vizsla,,,vizsla close up golden rust coat outdoor cinematic wide shot no text no words
+q27,question_scene,scene_q27.png,3,27,What dog breed is this?,Samoyed,,,samoyed close up fluffy white coat smiling expression cinematic wide shot no text no words
+q28,question_scene,scene_q28.png,3,28,What dog breed is this?,Bloodhound,,,bloodhound close up wrinkled droopy face cinematic wide shot no text no words
+q29,question_scene,scene_q29.png,3,29,What dog breed is this?,Whippet,,,whippet close up sleek slender build outdoor cinematic wide shot no text no words
+q30,question_scene,scene_q30.png,3,30,What dog breed is this?,Newfoundland,,,newfoundland close up massive fluffy black coat cinematic wide shot no text no words
+round_04,title_card,round_04_final.png,ROUND 4,,ROUND 4: FINAL CHALLENGE,,,,golden trophy surrounded by dog paw prints celebration cinematic wide shot no text no words no letters
+q31,question_scene,scene_q31.png,4,31,What dog breed is this?,Afghan Hound,,,afghan hound close up long silky flowing coat cinematic wide shot no text no words
+q32,question_scene,scene_q32.png,4,32,What dog breed is this?,Basenji,,,basenji close up alert expression short coat cinematic wide shot no text no words
+q33,question_scene,scene_q33.png,4,33,What dog breed is this?,Papillon,,,papillon close up butterfly shaped ears cinematic wide shot no text no words
+q34,question_scene,scene_q34.png,4,34,What dog breed is this?,Rhodesian Ridgeback,,,rhodesian ridgeback close up muscular tan coat cinematic wide shot no text no words
+q35,question_scene,scene_q35.png,4,35,What dog breed is this?,Saluki,,,saluki close up elegant slender silky coat cinematic wide shot no text no words
+outro,outro,outro_scoreboard.png,Outro,,How many did you get right?,,,,
+end_screen,outro,end_screen.png,End,,Subscribe for more Animal Quizzes!,,,,

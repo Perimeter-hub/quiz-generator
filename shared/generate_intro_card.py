@@ -153,6 +153,31 @@ QUIZ_CONFIGS = {
         "badge":    "ONLY 5% SCORE 35/35!",
         "badge_bg": "#3B6DFF",
     },
+    "quiz13": {
+        "bg": "#1A1A1A", "accent": "#FFCC00", "number": "35",
+        "line1": "GUESS THE SONG", "line2": "PLUS A WOULD YOU RATHER",
+        "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#CC0000",
+    },
+    "quiz14": {
+        "bg": "#1A1A1A", "accent": "#FFCC00", "number": "35",
+        "line1": "GUESS THE ANIMAL", "line2": "PLUS A WOULD YOU RATHER",
+        "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#3B6DFF",
+    },
+    "quiz15": {
+        "bg": "#1A1A1A", "accent": "#FFCC00", "number": "35",
+        "line1": "US HISTORY", "line2": "PLUS A WOULD YOU RATHER",
+        "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#CC0000",
+    },
+    "quiz22": {
+        "bg": "#1A1A1A", "accent": "#FFCC00", "number": "35",
+        "line1": "GUESS THE DOG BREED", "line2": "PLUS A WOULD YOU RATHER",
+        "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#3B6DFF",
+    },
+    "quiz23": {
+        "bg": "#1A1A1A", "accent": "#FFCC00", "number": "35",
+        "line1": "MOVIE SCENES PART 2", "line2": "PLUS A WOULD YOU RATHER",
+        "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#CC0000",
+    },
     "quiz10": {
         "bg":       "#1A1A1A",
         "accent":   "#FFCC00",

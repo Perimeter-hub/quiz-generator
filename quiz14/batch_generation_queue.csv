@@ -1,0 +1,55 @@
+asset_id,asset_type,file_name,round,question_number,question_text,answer,main_visual_clue,stat_pct,image_prompt
+opening_title,title_card,opening_title.png,Opening,,Guess the Animal!,,,,dramatic collage of wild animal eyes close up dark background cinematic wide shot no text no words no letters
+wyr_header,title_card,wyr_header.png,WarmUp,,WARM-UP: WOULD YOU RATHER?,,,,lush jungle canopy with dappled sunlight cinematic wide shot no text no words no letters
+w01,wyr_scene,,WarmUp,1,Dogs or Cats?,,🐶|🐱,68,
+w02,wyr_scene,,WarmUp,2,Ocean Animals or Jungle Animals?,,🐬|🐒,54,
+w03,wyr_scene,,WarmUp,3,Big Cats or Bears?,,🐅|🐻,57,
+w04,wyr_scene,,WarmUp,4,Birds or Reptiles?,,🦅|🦎,62,
+w05,wyr_scene,,WarmUp,5,Farm Animals or Zoo Animals?,,🐄|🦁,53,
+w06,wyr_scene,,WarmUp,6,Fast Animals or Strong Animals?,,🐆|🐘,58,
+w07,wyr_scene,,WarmUp,7,Cute and Small or Majestic and Large?,,🐹|🦒,64,
+w08,wyr_scene,,WarmUp,8,Nocturnal or Daytime Animals?,,🦉|🐿️,51,
+w09,wyr_scene,,WarmUp,9,Desert Animals or Arctic Animals?,,🐫|🐧,55,
+w10,wyr_scene,,WarmUp,10,Have a Pet Dog or a Pet Parrot?,,🐕|🦜,71,
+transition,title_card,transition.png,Transition,,Warm-up done! Now let's test your REAL animal knowledge!,,,,misty savanna at golden hour dramatic light cinematic wide shot no text no words no letters
+round_01,title_card,round_01_easy.png,ROUND 1,,ROUND 1: EASY,,,,bright colorful zoo entrance with lush plants cinematic wide shot no text no words no letters
+q01,question_scene,scene_q01.png,1,1,What animal is this?,Lion,,,majestic male lion close up golden mane savanna background cinematic wide shot no text no words
+q02,question_scene,scene_q02.png,1,2,What animal is this?,Elephant,,,massive African elephant close up detailed skin texture cinematic wide shot no text no words
+q03,question_scene,scene_q03.png,1,3,What animal is this?,Giraffe,,,tall giraffe close up patterned coat against blue sky cinematic wide shot no text no words
+q04,question_scene,scene_q04.png,1,4,What animal is this?,Zebra,,,zebra close up black and white stripes savanna cinematic wide shot no text no words
+q05,question_scene,scene_q05.png,1,5,What animal is this?,Penguin,,,emperor penguin close up icy Antarctic background cinematic wide shot no text no words
+q06,question_scene,scene_q06.png,1,6,What animal is this?,Koala,,,fluffy koala close up eucalyptus tree branch cinematic wide shot no text no words
+q07,question_scene,scene_q07.png,1,7,What animal is this?,Kangaroo,,,kangaroo close up outback landscape background cinematic wide shot no text no words
+q08,question_scene,scene_q08.png,1,8,What animal is this?,Panda,,,giant panda close up bamboo forest cinematic wide shot no text no words
+q09,question_scene,scene_q09.png,1,9,What animal is this?,Dolphin,,,dolphin leaping from sparkling blue ocean water cinematic wide shot no text no words
+q10,question_scene,scene_q10.png,1,10,What animal is this?,Owl,,,close up owl with large amber eyes forest background cinematic wide shot no text no words
+round_02,title_card,round_02_medium.png,ROUND 2,,ROUND 2: GETTING HARDER,,,,dense rainforest with hanging vines misty light cinematic wide shot no text no words no letters
+q11,question_scene,scene_q11.png,2,11,What animal is this?,Cheetah,,,cheetah close up running motion blur savanna cinematic wide shot no text no words
+q12,question_scene,scene_q12.png,2,12,What animal is this?,Polar Bear,,,polar bear close up icy Arctic tundra background cinematic wide shot no text no words
+q13,question_scene,scene_q13.png,2,13,What animal is this?,Flamingo,,,pink flamingo close up standing in shallow water cinematic wide shot no text no words
+q14,question_scene,scene_q14.png,2,14,What animal is this?,Chameleon,,,colorful chameleon close up detailed texture jungle branch cinematic wide shot no text no words
+q15,question_scene,scene_q15.png,2,15,What animal is this?,Octopus,,,octopus close up vibrant coral reef background cinematic wide shot no text no words
+q16,question_scene,scene_q16.png,2,16,What animal is this?,Hedgehog,,,tiny hedgehog close up curled up garden setting cinematic wide shot no text no words
+q17,question_scene,scene_q17.png,2,17,What animal is this?,Peacock,,,peacock close up colorful feathers fanned out cinematic wide shot no text no words
+q18,question_scene,scene_q18.png,2,18,What animal is this?,Sloth,,,sloth close up hanging from tree branch rainforest cinematic wide shot no text no words
+q19,question_scene,scene_q19.png,2,19,What animal is this?,Rhino,,,rhinoceros close up textured skin savanna background cinematic wide shot no text no words
+q20,question_scene,scene_q20.png,2,20,What animal is this?,Toucan,,,toucan close up colorful beak tropical rainforest cinematic wide shot no text no words
+round_03,title_card,round_03_expert.png,ROUND 3,,ROUND 3: EXPERT LEVEL,,,,deep ocean coral reef with dramatic blue light cinematic wide shot no text no words no letters
+q21,question_scene,scene_q21.png,3,21,What animal is this?,Platypus,,,platypus close up swimming in freshwater stream cinematic wide shot no text no words
+q22,question_scene,scene_q22.png,3,22,What animal is this?,Anteater,,,anteater close up long snout grassland background cinematic wide shot no text no words
+q23,question_scene,scene_q23.png,3,23,What animal is this?,Komodo Dragon,,,komodo dragon close up textured scales island background cinematic wide shot no text no words
+q24,question_scene,scene_q24.png,3,24,What animal is this?,Red Panda,,,red panda close up fluffy fur bamboo forest cinematic wide shot no text no words
+q25,question_scene,scene_q25.png,3,25,What animal is this?,Manatee,,,manatee close up gentle swimming underwater cinematic wide shot no text no words
+q26,question_scene,scene_q26.png,3,26,What animal is this?,Armadillo,,,armadillo close up armored shell desert background cinematic wide shot no text no words
+q27,question_scene,scene_q27.png,3,27,What animal is this?,Meerkat,,,meerkat close up standing alert desert background cinematic wide shot no text no words
+q28,question_scene,scene_q28.png,3,28,What animal is this?,Puffin,,,puffin close up colorful beak coastal cliff background cinematic wide shot no text no words
+q29,question_scene,scene_q29.png,3,29,What animal is this?,Lemur,,,ring tailed lemur close up Madagascar forest cinematic wide shot no text no words
+q30,question_scene,scene_q30.png,3,30,What animal is this?,Seahorse,,,seahorse close up coral reef underwater cinematic wide shot no text no words
+round_04,title_card,round_04_final.png,ROUND 4,,ROUND 4: FINAL CHALLENGE,,,,golden trophy surrounded by animal silhouettes celebration cinematic wide shot no text no words no letters
+q31,question_scene,scene_q31.png,4,31,What animal is this?,Pangolin,,,pangolin close up textured scales grassland background cinematic wide shot no text no words
+q32,question_scene,scene_q32.png,4,32,What animal is this?,Narwhal,,,narwhal close up long tusk arctic ocean cinematic wide shot no text no words
+q33,question_scene,scene_q33.png,4,33,What animal is this?,Axolotl,,,axolotl close up pink gills underwater aquarium cinematic wide shot no text no words
+q34,question_scene,scene_q34.png,4,34,What animal is this?,Capybara,,,capybara close up relaxing near water grassland cinematic wide shot no text no words
+q35,question_scene,scene_q35.png,4,35,What animal is this?,Tasmanian Devil,,,tasmanian devil close up textured fur forest background cinematic wide shot no text no words
+outro,outro,outro_scoreboard.png,Outro,,How many did you get right?,,,,
+end_screen,outro,end_screen.png,End,,Subscribe for more Animal Quizzes!,,,,

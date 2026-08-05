@@ -1,0 +1,55 @@
+asset_id,asset_type,file_name,round,question_number,question_text,answer,main_visual_clue,stat_pct,image_prompt
+opening_title,title_card,opening_title.png,Opening,,Guess the Movie From One Scene — Part 2!,,,,dramatic dark cinema red curtains glowing spotlight beam cinematic wide shot no text no words no letters
+wyr_header,title_card,wyr_header.png,WarmUp,,WARM-UP: WOULD YOU RATHER?,,,,cozy home theater with popcorn and glowing screen cinematic wide shot no text no words no letters
+w01,wyr_scene,,WarmUp,1,Action Movies or Comedies?,,💥|😂,56,
+w02,wyr_scene,,WarmUp,2,Movie Theater or Home Movie Night?,,🎬|🛋️,63,
+w03,wyr_scene,,WarmUp,3,Popcorn or Candy?,,🍿|🍬,72,
+w04,wyr_scene,,WarmUp,4,Sequel or Original Movie?,,2️⃣|1️⃣,58,
+w05,wyr_scene,,WarmUp,5,Horror or Romance?,,👻|💕,54,
+w06,wyr_scene,,WarmUp,6,Animated Film or Live Action?,,🎨|🎥,52,
+w07,wyr_scene,,WarmUp,7,Plot Twist or Happy Ending?,,🔀|😊,60,
+w08,wyr_scene,,WarmUp,8,Blockbuster or Indie Film?,,💰|🎞️,55,
+w09,wyr_scene,,WarmUp,9,Subtitles or Dubbed?,,📝|🗣️,66,
+w10,wyr_scene,,WarmUp,10,Marathon a Series or Watch a Standalone Film?,,📺|🎬,61,
+transition,title_card,transition.png,Transition,,Warm-up done! Now let's test your REAL movie knowledge!,,,,golden movie award statuettes red carpet spotlights cinematic wide shot no text no words no letters
+round_01,title_card,round_01_easy.png,ROUND 1,,ROUND 1: EASY,,,,warm classic cinema lobby with round lightbulbs cinematic wide shot no text no words no letters
+q01,question_scene,scene_q01.png,1,1,Guess the movie from this scene,Cast Away,,,deserted tropical island beach with makeshift shelter cinematic wide shot no text no words no people
+q02,question_scene,scene_q02.png,1,2,Guess the movie from this scene,The Wizard of Oz,,,tornado sweeping across Kansas farmland dramatic sky cinematic wide shot no text no words
+q03,question_scene,scene_q03.png,1,3,Guess the movie from this scene,Jaws,,,ocean surface with shark fin beach in background cinematic wide shot no text no words
+q04,question_scene,scene_q04.png,1,4,Guess the movie from this scene,E.T.,,,bicycle silhouette flying across full moon night sky cinematic wide shot no text no words no people
+q05,question_scene,scene_q05.png,1,5,Guess the movie from this scene,Jurassic Park,,,tropical island jungle with dinosaur silhouette misty rainforest cinematic wide shot no text no words
+q06,question_scene,scene_q06.png,1,6,Guess the movie from this scene,Titanic,,,couple at bow of large ocean liner ship sunset cinematic wide shot no text no words no people
+q07,question_scene,scene_q07.png,1,7,Guess the movie from this scene,Frozen,,,ice castle glittering on snowy mountain peak aurora sky cinematic wide shot no text no words
+q08,question_scene,scene_q08.png,1,8,Guess the movie from this scene,Up,,,small house lifted by colorful balloons floating clouds cinematic wide shot no text no words
+q09,question_scene,scene_q09.png,1,9,Guess the movie from this scene,Home Alone,,,cozy suburban house decorated for Christmas snow falling cinematic wide shot no text no words no people
+q10,question_scene,scene_q10.png,1,10,Guess the movie from this scene,Finding Nemo,,,vibrant coral reef underwater scene tropical fish cinematic wide shot no text no words
+round_02,title_card,round_02_medium.png,ROUND 2,,ROUND 2: GETTING HARDER,,,,dark movie theater rows of empty seats projector beam cinematic wide shot no text no words no letters
+q11,question_scene,scene_q11.png,2,11,Guess the movie from this scene,The Matrix,,,green digital code rain falling dark futuristic background cinematic wide shot no text no words
+q12,question_scene,scene_q12.png,2,12,Guess the movie from this scene,Inception,,,city street folding upward impossible architecture dreamlike cinematic wide shot no text no words
+q13,question_scene,scene_q13.png,2,13,Guess the movie from this scene,Back to the Future,,,silver sports car with glowing wheel trails suburban night cinematic wide shot no text no words
+q14,question_scene,scene_q14.png,2,14,Guess the movie from this scene,Star Wars,,,desert twin suns setting over sandy dunes cinematic wide shot no text no words
+q15,question_scene,scene_q15.png,2,15,Guess the movie from this scene,The Lion King,,,African savanna sunrise tall rock formation golden grasslands cinematic wide shot no text no words
+q16,question_scene,scene_q16.png,2,16,Guess the movie from this scene,Pirates of the Caribbean,,,old wooden pirate ship sailing through foggy waters cinematic wide shot no text no words no people
+q17,question_scene,scene_q17.png,2,17,Guess the movie from this scene,The Avengers,,,New York city skyline with portal opening in sky cinematic wide shot no text no words no people
+q18,question_scene,scene_q18.png,2,18,Guess the movie from this scene,Rocky,,,stone steps leading up to museum building city skyline cinematic wide shot no text no words no people
+q19,question_scene,scene_q19.png,2,19,Guess the movie from this scene,Harry Potter,,,tall gothic castle with towers overlooking lake dusk cinematic wide shot no text no words no people
+q20,question_scene,scene_q20.png,2,20,Guess the movie from this scene,Mad Max Fury Road,,,post-apocalyptic desert wasteland modified vehicle dust storm cinematic wide shot no text no words no people
+round_03,title_card,round_03_expert.png,ROUND 3,,ROUND 3: EXPERT LEVEL,,,,film noir style dark cinema dramatic shadows spotlight cinematic wide shot no text no words no letters
+q21,question_scene,scene_q21.png,3,21,Guess the movie from this scene,Psycho,,,gothic old house on hill behind motel sign black and white cinematic wide shot no text no words no people
+q22,question_scene,scene_q22.png,3,22,Guess the movie from this scene,Casablanca,,,foggy airport tarmac night vintage airplane silhouette black and white cinematic wide shot no text no words no people
+q23,question_scene,scene_q23.png,3,23,Guess the movie from this scene,Gladiator,,,ancient Roman Colosseum arena sand floor dramatic lighting cinematic wide shot no text no words no people
+q24,question_scene,scene_q24.png,3,24,Guess the movie from this scene,The Grand Budapest Hotel,,,pastel pink ornate hotel building snowy mountain symmetrical cinematic wide shot no text no words
+q25,question_scene,scene_q25.png,3,25,Guess the movie from this scene,Blade Runner,,,neon-lit futuristic cityscape rain falling flying vehicles cinematic wide shot no text no words no people
+q26,question_scene,scene_q26.png,3,26,Guess the movie from this scene,The Godfather,,,dark wood-paneled office desk single lamp shadowy decor cinematic wide shot no text no words no people
+q27,question_scene,scene_q27.png,3,27,Guess the movie from this scene,2001 A Space Odyssey,,,black monolith standing on desolate lunar surface stars cinematic wide shot no text no words no people
+q28,question_scene,scene_q28.png,3,28,Guess the movie from this scene,Alien,,,dark spaceship corridor dripping walls ominous shadows cinematic wide shot no text no words no people
+q29,question_scene,scene_q29.png,3,29,Guess the movie from this scene,True Detective,,,Louisiana bayou swamp dark atmospheric mystery cinematic wide shot no text no words no people
+q30,question_scene,scene_q30.png,3,30,Guess the movie from this scene,Fargo,,,Minnesota winter snow small town blizzard dark cinematic wide shot no text no words no people
+round_04,title_card,round_04_final.png,ROUND 4,,ROUND 4: FINAL CHALLENGE,,,,golden trophy glowing on dark pedestal celebration lights cinematic wide shot no text no words no letters
+q31,question_scene,scene_q31.png,4,31,Guess the movie from this scene,The Shawshank Redemption,,,old stone prison building courtyard dramatic sky cinematic wide shot no text no words no people
+q32,question_scene,scene_q32.png,4,32,Guess the movie from this scene,Pulp Fiction,,,retro diner booth with jukebox neon signs 1990s cinematic wide shot no text no words no people
+q33,question_scene,scene_q33.png,4,33,Guess the movie from this scene,Amelie,,,charming Parisian cafe street corner cobblestone golden light cinematic wide shot no text no words no people
+q34,question_scene,scene_q34.png,4,34,Guess the movie from this scene,Deadwood,,,1800s Wild West mining town muddy street saloon cinematic wide shot no text no words no people
+q35,question_scene,scene_q35.png,4,35,Guess the movie from this scene,Rome,,,ancient Rome Colosseum Forum senators toga dramatic epic cinematic wide shot no text no words no people
+outro,outro,outro_scoreboard.png,Outro,,How many did you get right?,,,,
+end_screen,outro,end_screen.png,End,,Subscribe for more Movie Trivia Quizzes!,,,,
