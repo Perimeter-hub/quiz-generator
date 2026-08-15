@@ -71,6 +71,7 @@ HOOK_LINES = {
     "quiz15": ("US HISTORY", "+ WOULD YOU RATHER!"),
     "quiz22": ("GUESS THE DOG BREED", "+ WOULD YOU RATHER!"),
     "quiz23": ("NAME THE MOVIE", "PART 2!"),
+    "quiz24": ("VIDEO GAME TRIVIA", "+ WOULD YOU RATHER!"),
 }
 HOOK_SUB = "Most people fail Q3..."
 # ─────────────────────────────────────────────────────────────────────────────

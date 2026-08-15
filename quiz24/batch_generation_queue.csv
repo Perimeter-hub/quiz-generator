@@ -1,0 +1,55 @@
+asset_id,asset_type,file_name,round,question_number,question_text,answer,main_visual_clue,stat_pct,image_prompt
+opening_title,title_card,opening_title.png,Opening,,Video Game Trivia!,,,,glowing retro arcade cabinet neon lights dark room cinematic wide shot no text no words no letters
+wyr_header,title_card,wyr_header.png,WarmUp,,WARM-UP: WOULD YOU RATHER?,,,,dark gaming setup with glowing monitor and controller cinematic wide shot no text no words no letters
+w01,wyr_scene,,WarmUp,1,Retro Games or Modern Games?,,👾|🎮,54,
+w02,wyr_scene,,WarmUp,2,PC Gaming or Console Gaming?,,🖥️|🎮,53,
+w03,wyr_scene,,WarmUp,3,Story-Driven Games or Open World Sandbox?,,📖|🗺️,58,
+w04,wyr_scene,,WarmUp,4,Epic Boss Battles or Free Exploration?,,⚔️|🧭,56,
+w05,wyr_scene,,WarmUp,5,Local Co-op or Online Multiplayer?,,🛋️|🌐,61,
+w06,wyr_scene,,WarmUp,6,Pixel Art Graphics or Realistic Graphics?,,🟪|📸,55,
+w07,wyr_scene,,WarmUp,7,Grinding for Loot or Speedrunning?,,⛏️|⏱️,52,
+w08,wyr_scene,,WarmUp,8,Game Soundtrack or Voice Acting?,,🎶|🎙️,63,
+w09,wyr_scene,,WarmUp,9,Physical Copy or Digital Download?,,💿|☁️,68,
+w10,wyr_scene,,WarmUp,10,Play Alone or Play With Friends?,,🧍|👥,60,
+transition,title_card,transition.png,Transition,,Warm-up done! Now let's test your REAL gaming knowledge!,,,,dark gaming convention hall with glowing screens cinematic wide shot no text no words no letters
+round_01,title_card,round_01_easy.png,ROUND 1,,ROUND 1: EASY,,,,bright retro arcade with rows of cabinets neon lights cinematic wide shot no text no words no letters
+q01,question_scene,scene_q01.png,1,1,What year was the original Pac-Man released?,1980,,,glowing retro arcade cabinet neon yellow light cinematic wide shot no text no words no numbers
+q02,question_scene,scene_q02.png,1,2,What company created the Mario franchise?,Nintendo,,,vintage 1980s Japanese game studio office retro tech cinematic wide shot no text no words
+q03,question_scene,scene_q03.png,1,3,What is the best-selling video game console of all time?,PlayStation 2,,,sleek dark gray gaming console on entertainment center cinematic wide shot no text no words
+q04,question_scene,scene_q04.png,1,4,What genre is Tetris?,Puzzle,,,falling colorful geometric blocks abstract digital art cinematic wide shot no text no words
+q05,question_scene,scene_q05.png,1,5,What was the first popular home video game console?,Magnavox Odyssey,,,vintage 1970s wood paneled television living room cinematic wide shot no text no words
+q06,question_scene,scene_q06.png,1,6,What company makes the Xbox?,Microsoft,,,modern black gaming console glowing green accent light cinematic wide shot no text no words
+q07,question_scene,scene_q07.png,1,7,What year was Minecraft first released?,2011,,,blocky pixelated landscape world abstract game art cinematic wide shot no text no words no numbers
+q08,question_scene,scene_q08.png,1,8,What is the best-selling video game of all time?,Minecraft,,,blocky pixelated mountain landscape sunset abstract game art cinematic wide shot no text no words
+q09,question_scene,scene_q09.png,1,9,What company developed Fortnite?,Epic Games,,,colorful battle royale island landscape abstract game art cinematic wide shot no text no words
+q10,question_scene,scene_q10.png,1,10,What genre is Call of Duty?,First-person shooter,,,dark military battlefield scene dramatic lighting cinematic wide shot no text no words no people
+round_02,title_card,round_02_medium.png,ROUND 2,,ROUND 2: GETTING HARDER,,,,dark server room with glowing racks gaming infrastructure cinematic wide shot no text no words no letters
+q11,question_scene,scene_q11.png,2,11,What is widely considered the first video game with a boss battle?,Space Invaders,,,glowing retro arcade screen green alien shapes dark room cinematic wide shot no text no words
+q12,question_scene,scene_q12.png,2,12,What year was the original PlayStation released?,1994,,,vintage 1990s gray gaming console living room cinematic wide shot no text no words no numbers
+q13,question_scene,scene_q13.png,2,13,What company created the Pokemon franchise?,Nintendo,,,glowing pixel art forest landscape retro game art cinematic wide shot no text no words
+q14,question_scene,scene_q14.png,2,14,What is widely considered the first fully 3D platformer game?,Super Mario 64,,,vintage 1990s 3D rendered castle landscape retro game art cinematic wide shot no text no words no numbers
+q15,question_scene,scene_q15.png,2,15,What genre is The Legend of Zelda?,Action-adventure,,,mystical fantasy forest with glowing sword on pedestal cinematic wide shot no text no words
+q16,question_scene,scene_q16.png,2,16,What year was the original Xbox released?,2001,,,vintage early 2000s black gaming console living room cinematic wide shot no text no words no numbers
+q17,question_scene,scene_q17.png,2,17,What company developed World of Warcraft?,Blizzard Entertainment,,,epic fantasy castle landscape dramatic sky abstract game art cinematic wide shot no text no words
+q18,question_scene,scene_q18.png,2,18,What was the first major esports tournament game in 1980?,Space Invaders,,,glowing retro arcade tournament hall neon lights cinematic wide shot no text no words no people
+q19,question_scene,scene_q19.png,2,19,What year was the Nintendo Switch released?,2017,,,modern hybrid gaming console on wooden table cinematic wide shot no text no words no numbers
+q20,question_scene,scene_q20.png,2,20,What genre is Among Us?,Social deduction,,,colorful spaceship corridor abstract game art cinematic wide shot no text no words
+round_03,title_card,round_03_expert.png,ROUND 3,,ROUND 3: EXPERT LEVEL,,,,dramatic dark esports arena with glowing stage lights cinematic wide shot no text no words no letters
+q21,question_scene,scene_q21.png,3,21,What company developed the original Doom?,id Software,,,dark demonic corridor glowing red light abstract game art cinematic wide shot no text no words
+q22,question_scene,scene_q22.png,3,22,What year did esports debut as a medal event at the Asian Games?,2018,,,dramatic esports arena stage with glowing screens cinematic wide shot no text no words no numbers no people
+q23,question_scene,scene_q23.png,3,23,What is the best-selling handheld game console of all time?,Nintendo DS,,,vintage 2000s handheld gaming device closeup cinematic wide shot no text no words
+q24,question_scene,scene_q24.png,3,24,What studio originally created The Sims franchise?,Maxis,,,miniature dollhouse style suburban home abstract game art cinematic wide shot no text no words
+q25,question_scene,scene_q25.png,3,25,What year was the first Call of Duty game released?,2003,,,dark World War II battlefield scene dramatic lighting cinematic wide shot no text no words no numbers no people
+q26,question_scene,scene_q26.png,3,26,What game is widely credited with popularizing the battle royale genre?,PUBG,,,tense island battlefield landscape dramatic fog cinematic wide shot no text no words no people
+q27,question_scene,scene_q27.png,3,27,What company developed Grand Theft Auto?,Rockstar Games,,,neon lit city street at night abstract game art cinematic wide shot no text no words no people
+q28,question_scene,scene_q28.png,3,28,What year was League of Legends released?,2009,,,epic fantasy battle arena glowing magic effects cinematic wide shot no text no words no numbers
+q29,question_scene,scene_q29.png,3,29,What genre is StarCraft?,Real-time strategy,,,futuristic alien battlefield landscape dramatic sky cinematic wide shot no text no words
+q30,question_scene,scene_q30.png,3,30,What studio created the Halo franchise?,Bungie,,,futuristic ringworld landscape space background cinematic wide shot no text no words
+round_04,title_card,round_04_final.png,ROUND 4,,ROUND 4: FINAL CHALLENGE,,,,golden trophy glowing on pedestal surrounded by game controllers celebration cinematic wide shot no text no words no letters
+q31,question_scene,scene_q31.png,4,31,What video game had the highest-grossing entertainment launch in history?,Grand Theft Auto V,,,neon lit city skyline at night abstract game art cinematic wide shot no text no words
+q32,question_scene,scene_q32.png,4,32,What year was the digital game platform Steam launched?,2003,,,glowing cloud storage digital library abstract tech art cinematic wide shot no text no words no numbers
+q33,question_scene,scene_q33.png,4,33,What studio developed The Witcher series?,CD Projekt Red,,,dark medieval fantasy forest with glowing magic cinematic wide shot no text no words
+q34,question_scene,scene_q34.png,4,34,What genre is Rocket League?,Vehicular soccer,,,futuristic stadium with glowing arena lights cinematic wide shot no text no words no people
+q35,question_scene,scene_q35.png,4,35,What studio created The Elder Scrolls series?,Bethesda Game Studios,,,epic medieval fantasy landscape dramatic mountains cinematic wide shot no text no words
+outro,outro,outro_scoreboard.png,Outro,,How many did you get right?,,,,
+end_screen,outro,end_screen.png,End,,Subscribe for more Gaming Quizzes!,,,,
