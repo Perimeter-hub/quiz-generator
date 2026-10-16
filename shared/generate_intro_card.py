@@ -183,6 +183,11 @@ QUIZ_CONFIGS = {
         "line1": "VIDEO GAME TRIVIA", "line2": "PLUS A WOULD YOU RATHER",
         "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#3B6DFF",
     },
+    "quiz26": {
+        "bg": "#1A1A1A", "accent": "#FFCC00", "number": "35",
+        "line1": "MUSICAL INSTRUMENTS", "line2": "PLUS A WOULD YOU RATHER",
+        "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#CC0000",
+    },
     "quiz25": {
         "bg": "#1A1A1A", "accent": "#FFCC00", "number": "35",
         "line1": "AMERICAN LANDMARKS", "line2": "PLUS A WOULD YOU RATHER",

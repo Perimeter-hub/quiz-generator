@@ -1,0 +1,55 @@
+asset_id,asset_type,file_name,round,question_number,question_text,answer,main_visual_clue,stat_pct,image_prompt
+opening_title,title_card,opening_title.png,Opening,,Guess the Musical Instrument!,,,,grand concert hall stage spotlights golden instruments silhouette cinematic wide shot no text no words no letters no people
+wyr_header,title_card,wyr_header.png,WarmUp,,WARM-UP: WOULD YOU RATHER?,,,,colorful music festival stage lights bokeh cinematic wide shot no text no words no letters no people
+w01,wyr_scene,,WarmUp,1,Live Concert or Studio Recording?,,🎤|🎙️,57,
+w02,wyr_scene,,WarmUp,2,Piano or Guitar?,,🎹|🎸,59,
+w03,wyr_scene,,WarmUp,3,Sing in the Shower or Sing on Stage?,,🚿|🎭,54,
+w04,wyr_scene,,WarmUp,4,Vinyl Records or Streaming?,,📀|📱,62,
+w05,wyr_scene,,WarmUp,5,Play in a Band or Play Solo?,,🥁|🎻,56,
+w06,wyr_scene,,WarmUp,6,Rock Music or Pop Music?,,🤘|🎧,51,
+w07,wyr_scene,,WarmUp,7,Learn Any Instrument Instantly or Speak Any Language?,,🎷|🌍,58,
+w08,wyr_scene,,WarmUp,8,Headphones or Speakers?,,🎧|🔊,55,
+w09,wyr_scene,,WarmUp,9,Music Festival or Quiet Jazz Club?,,🎪|🎺,60,
+w10,wyr_scene,,WarmUp,10,Always Hear a Soundtrack or Never Hear Music Again?,,🎶|🔇,66,
+transition,title_card,transition.png,Transition,,Warm-up done! Now let's test your REAL music knowledge!,,,,orchestra pit empty chairs music stands warm light cinematic wide shot no text no words no letters no people
+round_01,title_card,round_01_easy.png,ROUND 1,,ROUND 1: EASY,,,,school music room with instruments on shelves cinematic wide shot no text no words no letters no people
+q01,question_scene,scene_q01.png,1,1,What instrument is this?,Piano,,,"grand piano keys and open lid, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q02,question_scene,scene_q02.png,1,2,What instrument is this?,Acoustic Guitar,,,"acoustic guitar wooden body strings, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q03,question_scene,scene_q03.png,1,3,What instrument is this?,Violin,,,"violin with bow on dark velvet, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q04,question_scene,scene_q04.png,1,4,What instrument is this?,Drum Kit,,,"full drum kit with cymbals, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q05,question_scene,scene_q05.png,1,5,What instrument is this?,Trumpet,,,"shiny brass trumpet valves, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q06,question_scene,scene_q06.png,1,6,What instrument is this?,Saxophone,,,"golden saxophone curved bell, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q07,question_scene,scene_q07.png,1,7,What instrument is this?,Flute,,,"silver concert flute, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q08,question_scene,scene_q08.png,1,8,What instrument is this?,Harp,,,"large golden concert harp strings, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q09,question_scene,scene_q09.png,1,9,What instrument is this?,Accordion,,,"red accordion with bellows, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q10,question_scene,scene_q10.png,1,10,What instrument is this?,Electric Guitar,,,"electric guitar sunburst body neon glow, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+round_02,title_card,round_02_medium.png,ROUND 2,,ROUND 2: GETTING HARDER,,,,cozy music shop wall of instruments cinematic wide shot no text no words no letters no people
+q11,question_scene,scene_q11.png,2,11,What instrument is this?,Cello,,,"cello standing with bow, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q12,question_scene,scene_q12.png,2,12,What instrument is this?,Banjo,,,"banjo round body strings, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q13,question_scene,scene_q13.png,2,13,What instrument is this?,Harmonica,,,"silver harmonica on wooden table, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q14,question_scene,scene_q14.png,2,14,What instrument is this?,Trombone,,,"brass trombone slide extended, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q15,question_scene,scene_q15.png,2,15,What instrument is this?,Clarinet,,,"black clarinet silver keys, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q16,question_scene,scene_q16.png,2,16,What instrument is this?,Tambourine,,,"tambourine with jingles, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q17,question_scene,scene_q17.png,2,17,What instrument is this?,Xylophone,,,"colorful wooden xylophone with mallets, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q18,question_scene,scene_q18.png,2,18,What instrument is this?,Ukulele,,,"small ukulele on sandy beach, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q19,question_scene,scene_q19.png,2,19,What instrument is this?,Bagpipes,,,"Scottish bagpipes tartan, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q20,question_scene,scene_q20.png,2,20,What instrument is this?,French Horn,,,"coiled brass french horn, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+round_03,title_card,round_03_expert.png,ROUND 3,,ROUND 3: EXPERT LEVEL,,,,vintage recording studio mixing desk warm lights cinematic wide shot no text no words no letters no people
+q21,question_scene,scene_q21.png,3,21,What instrument is this?,Double Bass,,,"upright double bass jazz club, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q22,question_scene,scene_q22.png,3,22,What instrument is this?,Oboe,,,"wooden oboe double reed, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q23,question_scene,scene_q23.png,3,23,What instrument is this?,Tuba,,,"large brass tuba bell, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q24,question_scene,scene_q24.png,3,24,What instrument is this?,Mandolin,,,"teardrop mandolin wooden, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q25,question_scene,scene_q25.png,3,25,What instrument is this?,Sitar,,,"Indian sitar long neck ornate, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q26,question_scene,scene_q26.png,3,26,What instrument is this?,Didgeridoo,,,"long wooden didgeridoo Australian outback, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q27,question_scene,scene_q27.png,3,27,What instrument is this?,Bongo Drums,,,"pair of bongo drums, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q28,question_scene,scene_q28.png,3,28,What instrument is this?,Marimba,,,"wooden marimba with mallets, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q29,question_scene,scene_q29.png,3,29,What instrument is this?,Kalimba,,,"kalimba thumb piano wooden, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q30,question_scene,scene_q30.png,3,30,What instrument is this?,Pan Flute,,,"pan flute reeds bamboo, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+round_04,title_card,round_04_final.png,ROUND 4,,ROUND 4: FINAL CHALLENGE,,,,golden trophy on pedestal spotlight concert stage cinematic wide shot no text no words no letters no people
+q31,question_scene,scene_q31.png,4,31,What instrument is this?,Theremin,,,"theremin with antennas electronic instrument, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q32,question_scene,scene_q32.png,4,32,What instrument is this?,Harpsichord,,,"ornate baroque harpsichord painted lid, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q33,question_scene,scene_q33.png,4,33,What instrument is this?,Bassoon,,,"long wooden bassoon, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q34,question_scene,scene_q34.png,4,34,What instrument is this?,Steel Drums,,,"Caribbean steel drum pans tropical, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+q35,question_scene,scene_q35.png,4,35,What instrument is this?,Lute,,,"medieval lute carved body, cinematic close-up, studio lighting, dark background, no text no words no letters, no people"
+outro,outro,outro_scoreboard.png,Outro,,How many did you get right?,,,,
+end_screen,outro,end_screen.png,End,,Subscribe for more Music Quizzes!,,,,
