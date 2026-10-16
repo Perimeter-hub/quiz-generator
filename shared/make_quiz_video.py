@@ -431,6 +431,52 @@ def make_wyr_segments(row):
     return segs
 
 
+# ── MULTIPLE CHOICE (optional "options" CSV column: 3 wrong answers joined by "|") ──
+LETTERS = "ABCD"
+
+def mc_layout(row):
+    """Returns (list of 4 option strings, index of correct) or None if no options."""
+    raw = (row.get("options") or "").strip()
+    if not raw:
+        return None
+    wrong = [strip_emoji(x.strip()) for x in raw.split("|") if x.strip()][:3]
+    if len(wrong) < 3:
+        return None
+    qn = int(row.get("question_number") or 0)
+    correct_idx = (qn * 3 + 1) % 4          # spreads the correct letter evenly
+    opts = wrong[:]
+    opts.insert(correct_idx, strip_emoji(row["answer"].strip()))
+    return opts, correct_idx
+
+def draw_options(img, opts, correct_idx=None):
+    """2x2 grid of answer plaques at the bottom. If correct_idx is set, highlight it and dim the rest."""
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(overlay)
+    x0, gap, bh = 112, 14, 68
+    bw = (W - x0 - 30 - gap) // 2
+    font = load_font(32, bold=True)
+    lfont = load_font(36, bold=True)
+    for i, text in enumerate(opts):
+        col, rw = i % 2, i // 2
+        x = x0 + col * (bw + gap)
+        y = H - 30 - 2 * bh - gap + rw * (bh + gap)
+        if correct_idx is None:
+            fill, tcol, lcol = (10, 20, 80, 215), COL_WHITE, COL_YELLOW
+        elif i == correct_idx:
+            fill, tcol, lcol = (20, 150, 40, 245), COL_WHITE, COL_YELLOW
+        else:
+            fill, tcol, lcol = (30, 30, 30, 130), (170, 170, 170), (140, 140, 140)
+        d.rounded_rectangle([(x, y), (x + bw, y + bh)], radius=18, fill=fill)
+        d.ellipse([(x + 12, y + 10), (x + 12 + 48, y + 10 + 48)], fill=(255, 255, 255, 40 if correct_idx not in (None, i) else 70))
+        lb = d.textbbox((0, 0), LETTERS[i], font=lfont)
+        d.text((x + 36 - (lb[2] - lb[0]) // 2, y + 34 - (lb[3] - lb[1]) // 2 - 4), LETTERS[i], font=lfont, fill=lcol)
+        f = font
+        while d.textbbox((0, 0), text, font=f)[2] > bw - 90 and f.size > 20:
+            f = load_font(f.size - 2, bold=True)
+        tb = d.textbbox((0, 0), text, font=f)
+        d.text((x + 76, y + bh // 2 - (tb[3] - tb[1]) // 2 - 4), text, font=f, fill=tcol)
+    return Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
+
 def make_segments(row):
     img_path = os.path.join(IMAGES_DIR, row["file_name"])
     atype    = row["asset_type"]
@@ -439,6 +485,8 @@ def make_segments(row):
     qnum     = row["question_number"].strip()
     base     = load_base(img_path)
     segs     = []
+    mc       = mc_layout(row) if atype == "question_scene" else None
+    bar_y    = 0.62 if mc else 0.82
 
     if atype == "title_card":
         img = base.copy()
@@ -461,12 +509,9 @@ def make_segments(row):
     elif atype == "question_scene":
         # No Q-number badge anywhere (number is in the image or not needed)
         img_q = base.copy()
-        if not CLEAN_STYLE:
-            # Photo-scene quizzes (quiz1,3,4): question text drawn at bottom
-            img_q = draw_bar(img_q, qtext, 0.82, COL_Q_BAR, COL_WHITE, fsize=36, bold=True)
-        else:
-            # CLEAN_STYLE (quiz2,5-10): question already baked into image, draw it at bottom anyway
-            img_q = draw_bar(img_q, qtext, 0.82, COL_Q_BAR, COL_WHITE, fsize=36, bold=True)
+        img_q = draw_bar(img_q, qtext, bar_y, COL_Q_BAR, COL_WHITE, fsize=36, bold=True)
+        if mc:
+            img_q = draw_options(img_q, mc[0])
         # Question number badge top-right (only for photo-scenes — CLEAN_STYLE has it in image)
         if qnum and not CLEAN_STYLE:
             img_q = draw_qnum_badge(img_q, qnum)
@@ -478,7 +523,9 @@ def make_segments(row):
             segs.append((cd_frame, 1.0, "countdown"))
 
         img_a = base.copy()
-        img_a = draw_bar(img_a, f"{answer}", 0.82, COL_A_BAR, COL_YELLOW, fsize=48, bold=True)
+        img_a = draw_bar(img_a, f"{answer}", bar_y, COL_A_BAR, COL_YELLOW, fsize=48, bold=True)
+        if mc:
+            img_a = draw_options(img_a, mc[0], mc[1])
         if qnum and not CLEAN_STYLE:
             img_a = draw_qnum_badge(img_a, qnum)
         img_a = add_avatar(img_a)
