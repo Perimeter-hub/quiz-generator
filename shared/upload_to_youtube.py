@@ -155,6 +155,7 @@ def main():
     ap.add_argument("--publish-at", default=None,
                     help="ISO datetime with timezone, e.g. 2026-07-10T15:00:00-04:00")
     ap.add_argument("--file", default=None, help="override video file path")
+    ap.add_argument("--private", action="store_true", help="upload as private (no schedule)")
     args = ap.parse_args()
 
     filepath = args.file or (f"{_folder}_short.mp4" if args.short else f"{_folder}_final.mp4")
@@ -163,6 +164,12 @@ def main():
         sys.exit(1)
 
     m, playlist_id, pinned = load_metadata(args.short)
+    state_path = "published.json"
+    state = json.load(open(state_path)) if os.path.exists(state_path) else {}
+    if args.short and state.get("video_id") and "youtu.be/" not in m["description"]:
+        m["description"] = f"▶ Full CombiQuiz: https://youtu.be/{state['video_id']}\n\n" + m["description"]
+    if args.private:
+        m["privacy"] = "private"
 
     print(f"Quiz Blitz — YouTube Uploader")
     print(f"File:  {filepath}")
@@ -179,6 +186,8 @@ def main():
     if not args.short:
         pin_comment(service, video_id, pinned)
 
+    state["short_id" if args.short else "video_id"] = video_id
+    json.dump(state, open(state_path, "w"))
     print(f"\nDone! Video: https://youtube.com/watch?v={video_id}")
     if args.publish_at:
         print("Status: scheduled (private until publish time)")

@@ -58,15 +58,9 @@ def main():
     emit("\n--- PINNED COMMENT (post after upload, then pin) ---")
     emit(pinned)
 
-    emit("\n--- MANUAL STEPS ---")
-    emit("1. Go to studio.youtube.com -> Create -> Upload video")
-    emit(f"2. Upload {folder}_final.mp4, paste Title/Description/Tags above")
-    emit("3. Set thumbnail: images_and_videos/intro_card.png (or let YouTube use first frame)")
-    emit("4. Set Language = English (US) in Advanced settings")
-    emit("5. Publish (or schedule)")
-    emit(f"6. Upload {folder}_short.mp4 the same way, 30-60 min later")
-    emit("7. Post the pinned comment above, then pin it (3-dot menu -> Pin)")
-    emit("8. On the Short: Add similar video -> link to the main video")
+    emit("\n--- NEXT COMMAND (uploads both videos as scheduled, thumbnail + playlist + comment automatic) ---")
+    emit(f"bash shared/publish_quiz.sh {folder}")
+    emit("Afterwards only 2 clicks in Studio: pin the comment; link the Short to the main video.")
     emit("#" * 60)
 
     with open("review.txt", "w", encoding="utf-8") as f:

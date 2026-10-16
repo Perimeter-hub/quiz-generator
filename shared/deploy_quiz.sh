@@ -24,19 +24,25 @@ echo "  Target: $QUIZ"
 echo "════════════════════════════════════════"
 echo ""
 
-echo "▶ Step 1/5: Downloading quiz files from GitHub..."
+echo "▶ Step 1/5: Syncing files (local-first, never overwrites good local files)..."
+if git rev-parse --git-dir >/dev/null 2>&1; then
+    git pull --ff-only -q 2>/dev/null && echo "  ✓ git pull OK" || echo "  ℹ git pull skipped (local changes / no access) — using local files"
+fi
 mkdir -p "$QUIZ"
 for f in batch_generation_queue.csv generate_images.py metadata.json; do
-    curl -sL "${REPO}/${QUIZ}/${f}?nocache=${TS}" -o "${QUIZ}/${f}"
+    if [ ! -s "${QUIZ}/${f}" ] || head -c 12 "${QUIZ}/${f}" | grep -q "404"; then
+        curl -fsL "${REPO}/${QUIZ}/${f}?nocache=${TS}" -o "${QUIZ}/${f}" || { echo "  ✗ ${QUIZ}/${f} not found locally or on GitHub. Apply the quiz patch / git pull first."; exit 1; }
+    fi
 done
-echo "  ✓ CSV, generator, metadata downloaded"
+echo "  ✓ quiz files ready"
 echo ""
 
-echo "▶ Step 2/5: Downloading latest shared scripts..."
+echo "▶ Step 2/5: Checking shared scripts..."
 for f in make_quiz_video.py generate_intro_card.py make_shorts.py prepare_review.py; do
-    curl -sL "${REPO}/shared/${f}?nocache=${TS}" -o "shared/${f}"
+    [ -s "shared/${f}" ] && ! head -c 12 "shared/${f}" | grep -q "404" || curl -fsL "${REPO}/shared/${f}?nocache=${TS}" -o "shared/${f}"
 done
-echo "  ✓ All scripts updated"
+grep -q "\"$QUIZ\"" shared/generate_intro_card.py || { echo "  ✗ shared/generate_intro_card.py has no config for $QUIZ — run git pull / apply patch."; exit 1; }
+echo "  ✓ OK"
 echo ""
 
 cd "$QUIZ"
@@ -62,9 +68,10 @@ echo ""
 echo "════════════════════════════════════════"
 echo "  ✅ READY FOR YOUR REVIEW — $QUIZ"
 echo "════════════════════════════════════════"
-echo "  Files ready to upload:"
-echo "    ${QUIZ}_final.mp4"
-echo "    ${QUIZ}_short.mp4"
-echo "  Full details: ${QUIZ}/review.txt"
-echo "  Nothing was uploaded automatically — publish manually when happy."
+echo "  Files: ${QUIZ}_final.mp4, ${QUIZ}_short.mp4, review.txt"
+echo "  Take a look at the video, then run the ONLY command left:"
+echo ""
+echo "      bash shared/publish_quiz.sh $QUIZ"
+echo ""
+echo "  (uploads both videos as SCHEDULED — private until the next free slot)"
 echo "════════════════════════════════════════"
