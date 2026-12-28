@@ -73,6 +73,7 @@ HOOK_LINES = {
     "quiz23": ("NAME THE MOVIE", "PART 2!"),
     "quiz24": ("VIDEO GAME TRIVIA", "+ WOULD YOU RATHER!"),
     "quiz25": ("AMERICAN LANDMARKS", "+ WOULD YOU RATHER!"),
+    "quiz32": ("SPACE TRIVIA", "+ WOULD YOU RATHER!"),
     "quiz27": ("HOLIDAY TRIVIA", "+ WOULD YOU RATHER!"),
     "quiz26": ("NAME THE INSTRUMENT", "+ WOULD YOU RATHER!"),
 }

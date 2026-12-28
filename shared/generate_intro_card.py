@@ -183,6 +183,11 @@ QUIZ_CONFIGS = {
         "line1": "VIDEO GAME TRIVIA", "line2": "PLUS A WOULD YOU RATHER",
         "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#3B6DFF",
     },
+    "quiz32": {
+        "bg": "#0A0A2E", "accent": "#FFCC00", "number": "35",
+        "line1": "SPACE & ASTRONOMY", "line2": "PLUS A WOULD YOU RATHER",
+        "line3": "WARM-UP ROUND!", "badge": "ONLY 5% SCORE 35/35!", "badge_bg": "#CC0000",
+    },
     "quiz27": {
         "bg": "#0B3D2E", "accent": "#FFCC00", "number": "35",
         "line1": "HOLIDAY SEASON TRIVIA", "line2": "PLUS A WOULD YOU RATHER",
